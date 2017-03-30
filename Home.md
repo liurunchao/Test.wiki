@@ -1,1 +1,3 @@
-Welcome to the Test wiki![test](www.baidu.com)### Test
+Welcome to the Test wiki!
+1. Test1
+2. Test2
